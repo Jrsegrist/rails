@@ -86,13 +86,13 @@ group :cable do
   gem "websocket-client-simple", github: "matthewd/websocket-client-simple", branch: "close-race", require: false
 
   gem "blade", require: false, platforms: [:ruby]
-  gem "blade-sauce_labs_plugin", require: false, platforms: [:ruby]
+  gem "blade-sauce_labs_plugin", ">= 0.7.3", require: false, platforms: [:ruby]
   gem "sprockets-export", require: false
 end
 
 group :storage do
   gem "aws-sdk", "~> 2", require: false
-  gem "google-cloud-storage", "~> 1.3", require: false
+  gem "google-cloud-storage", "~> 1.13", ">= 1.13.0", require: false
   gem "azure-storage", require: false
 
   gem "mini_magick"
